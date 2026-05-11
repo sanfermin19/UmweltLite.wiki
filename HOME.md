@@ -1,13 +1,16 @@
-# Welcome to the UmweltLite wiki!
+# Welcome to the UmweltLite Wiki
 
-**NOTE:** This mod does nothing for players and only for developers looking to inject complex personalities into mobs for game-play variety.
+UmweltLite is a performance-first entity AI framework for NeoForge 1.21.1. It allows developers to dictate complex mob goals, states, and behaviors using a Circumplex Affect Model (Valence, Arousal, and Energy) and an optimized custom navigation system.
 
-A performant-prioritizing entity AI framework for Neoforge 1.21.1 used for dictating complex mob goals, states and behaviors based off a Circumplex Affect Model using three axes (Valence, Arousal and Energy) as well as an optimized path finding system.
+NOTE: This is a developer-first API. It provides background logic for complex personalities and does not add player-first content on it's own.
 
-## FEATURES
-* Easy to integrate API hooks for custom event triggers for specialized events.
-* Custom mod-agnostic wrappers for easy mob customization for your favorite mods.
-* Complex Goal set-up which are gated by emotions and personality values.
-* Performant raycast based path-finding with memory caches and navigation.
-* Easy to navigate and operate commands that view or modify mobs (personality, knowledge, etc)
+Key Features
+* Emotionally-Driven Goals: Complex AI behaviors gated by real-time affective states and unique personality values.
 
+* Streamlined API Hooks: Easy-to-integrate hooks for custom event triggers and specialized entity logic.
+
+* Mod-Agnostic Wrappers: Simplified wrappers for quick customization of mobs from other mods.
+
+* Advanced Navigation: Performant raycast-based pathfinding featuring memory and knowledge facts.
+
+* Developer Tooling: In-game commands to view, debug, or modify an entity's internal state (personality, knowledge, etc.).

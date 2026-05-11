@@ -4,7 +4,7 @@ UmweltLite is a performance-first entity AI framework for NeoForge 1.21.1. It al
 
 NOTE: This is a developer-first API. It provides background logic for complex personalities and does not add player-first content on it's own.
 
-Key Features
+## Key Features
 * Emotionally-Driven Goals: Complex AI behaviors gated by real-time affective states and unique personality values.
 
 * Streamlined API Hooks: Easy-to-integrate hooks for custom event triggers and specialized entity logic.
